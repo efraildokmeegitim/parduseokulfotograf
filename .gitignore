@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.deb
+.env
+*.pem
+*.key
+*token*
+.DS_Store
+Thumbs.db
